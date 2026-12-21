@@ -86,7 +86,7 @@ export const education = [
       '(Policy & Compliance) Learned to plan security audits, assess risk, and document controls for compliance and business continuity.',
       'Digital Forensics; DFIR (Incident Response, Threat Hunting, SIEM); Malware Analysis & Reverse Engineering'
     ],
-    tools: ['Burp Suite', 'OWASP ZAP', 'Wireshark', 'Volatility', 'YARA', 'Python', 'Bash', ],
+    tools: ['Burp Suite', 'OWASP ZAP', 'Wireshark', 'Volatility', 'YARA', 'Python', 'Bash' ],
     organization: 'National Forensic Sciences University',
     location: 'Gandhinagar, Gujarat',
     date: 'Sep 2022 – May 2024',
