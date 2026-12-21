@@ -253,11 +253,33 @@ a, button { transition: color 140ms, border-color 140ms, background-color 140ms;
   overflow-wrap: anywhere;
 }
 
-.study-count, .note-date { color: var(--muted); font: 400 0.9rem/1.4 'Source Sans 3', sans-serif; }
-.note-date, .study-options { display: flex; align-items: center; flex-wrap: wrap; gap: 0.2rem 0.55rem; }
-.note-date time { white-space: nowrap; }
-.note-live { display: inline-flex; align-items: center; gap: 0.3rem; color: #82d9ab; font-weight: 600; }
-.note-live::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 50%; background: currentColor; }
+.study-count, .note-date { color: var(--muted); font: 400 0.825rem/1.4 'Source Sans 3', sans-serif; }
+.note-date, .study-options { display: flex; align-items: center; flex-wrap: wrap; }
+.note-date { gap: 0.25rem 0.4rem; font-size: 0.8rem; }
+.note-date time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.note-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.12rem 0.44rem;
+  border: 1px solid #285442;
+  border-radius: 999px;
+  background: #10281f;
+  color: #9aeac2;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+.note-live::before {
+  content: '';
+  width: 0.34rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #56db98;
+  box-shadow: 0 0 0 2px #56db9826;
+}
 .study-options { margin-block: 0.5rem; border-bottom: 1px solid var(--border); gap: 0 1rem; }
 .study-options button { padding: 0.6rem 0; background: transparent; border: 0; border-bottom: 2px solid transparent; color: var(--muted); font-weight: 600; }
 .study-options button[aria-pressed="true"] { color: var(--accent); border-color: currentColor; }

@@ -39,19 +39,10 @@ The green Live indicator lasts seven days. Dates display in India Standard Time.
 
 Copy `content/writeups/_template.md` to a new Markdown file in the same folder. The template stays hidden. Use filenames such as `2026-12-21-example.md` for newest-first ordering.
 
-## Git workflow
+## GitHub Pages
 
 Commit the application, content, public assets, configuration, and both npm manifests. Git ignores `node_modules/`, `dist/`, local environment files, `study-material/`, and `trash/`. Keep separate backups of any local documents you want to retain.
 
-For a **new, empty remote repository**, run the following once from this directory. Replace `YOUR_REPOSITORY_URL` with the repository URL.
+Use GitHub Actions as the Pages source. The workflow in `.github/workflows/jekyll-gh-pages.yml` builds the Vite site for `/portfolio/` on pushes to `main` and publishes only `dist/`. It keeps the original GitHub Jekyll template filename to replace that workflow. If the old Jekyll workflow has a different name, retire it before enabling this one.
 
-```sh
-git init -b main
-git add .
-git status --short
-git commit -m "Add portfolio site and Markdown content"
-git remote add origin YOUR_REPOSITORY_URL
-git push -u origin main
-```
-
-If the remote already has commits, start from a clone of that repository and copy the site files into it so you keep the existing history.
+When updating an existing remote, start from its current branch and keep the existing history. Review `git status --short` and `git diff --cached` before committing. The résumé, contact details, notes and write-ups are public.

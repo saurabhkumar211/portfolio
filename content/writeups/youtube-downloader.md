@@ -198,11 +198,11 @@ when it finishes, files appear right on your desktop, unless you change the fold
 
 you will see stuff like:
 
-* `Sheila Ki Jawani Full Song - Tees Maar` [`Khan.mp`](http://Khan.mp)`3`
+* `Sheila Ki Jawani Full Song - Tees Maar Khan.mp3`
 
-* `Chammak Challo - Ra` [`One.mp`](http://One.mp)`3`
+* `Chammak Challo - Ra One.mp3`
 
-* `Kombdi Palali -` [`Jatra.mp`](http://Jatra.mp)`3`
+* `Kombdi Palali - Jatra.mp3`
 
 they behave like normal media files. you can:
 
