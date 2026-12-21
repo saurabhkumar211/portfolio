@@ -1,6 +1,4 @@
-# How to Download YouTube Videos, Playlists and Audio in Bulk (2025 Step by Step Guide for Non Techies)  | Unlimited Free
-
-tired of clicking "download" on every single video like some sort of unpaid intern?
+# How to Download YouTube Videos, Playlists and Audio in Bulk
 
 this guide shows you how to:
 
@@ -11,6 +9,8 @@ this guide shows you how to:
 * save everything as mp3 or full video
 
 * do it on windows 10 or windows 11, even if you are "not good with computers"
+
+* For Mac or Linux
 
 no fancy stuff, just copy, paste, enter, done.
 
@@ -48,6 +48,7 @@ we will use 2 programs:
 both are open source, used by millions of nerds already.
 
 ---
+For Windows User:
 
 ## step 1 - install windows terminal (if you do not already have it)
 
@@ -182,7 +183,7 @@ press **enter**.
 
 now it will process all the links, one after another. you will see progress bars and file names.
 
-### option b - download full videos
+### option b - For Mac or Linux user
 
 if you want video plus audio, use:
 
