@@ -97,7 +97,7 @@ export const education = [
     start: '2019-09',
     highlight: 'Web development, programming, and database management',
     summary: 'I built web pages with HTML, CSS, and JavaScript, wrote SQL queries, and worked with documents in MongoDB. I also studied data structures, operating systems, and networking.',
-    tools: ['HTML', 'CSS', 'JavaScript', 'SQL', 'MongoDB'],
+    tools: ['HTML', 'CSS', 'JavaScript', 'SQL', 'MongoDB', 'C/C++'],
     organization: 'Atal Bihari Vajpayee Vishwavidyalay University',
     location: 'Bilaspur, Chhattisgarh',
     date: 'Sep 2019 – May 2022',
