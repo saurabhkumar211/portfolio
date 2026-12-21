@@ -1,0 +1,130 @@
+{
+  "bash/00-bash-scripting.md": {
+    "updated": "2026-10-23T12:03:56.903Z",
+    "sha256": "4613e6055b1038dc0d79a12388c0e130d458f6d950a4210fd99e830631dec5f1"
+  },
+  "bash/01-chapter-1.md": {
+    "updated": "2026-10-31T17:50:16.099Z",
+    "sha256": "eea2ea8b14179c6315ad4da08560b7aa28dc3410ad8a01cba396eb370a879497"
+  },
+  "bash/02-chapter-2.md": {
+    "updated": "2026-10-31T17:54:44.863Z",
+    "sha256": "498d10ad2da1a95380e328113223c97bea9a394d9838586664910c8dd4e34fe1"
+  },
+  "bash/11-challenge-1.md": {
+    "updated": "2026-11-06T06:43:31.799Z",
+    "sha256": "58f0b9c9c88a84cc9589dfd98fb4fd8bc12d4a9b15cf7bb743ca4ec5bbd95bc8"
+  },
+  "bash/12-challenge-2.md": {
+    "updated": "2026-11-06T06:43:31.799Z",
+    "sha256": "2371765b7796b98c0fc65b880cd8ae23df8707be5ffff6c3b28bf93fc015bb41"
+  },
+  "bash/13-challenge-3.md": {
+    "updated": "2026-11-06T06:43:31.799Z",
+    "sha256": "22f845eaac997631969097e66e22536349839abe4433733c80612969e3e41df1"
+  },
+  "bash/14-challenge-4.md": {
+    "updated": "2026-11-06T06:43:31.799Z",
+    "sha256": "024a91601cf7de4a55c35a0ac22fcebb721bf1a888816f3ebab9fcd6430e0252"
+  },
+  "bash/15-challenge-5.md": {
+    "updated": "2026-11-06T06:43:31.799Z",
+    "sha256": "afbba0b43f6b3022f62f1fbc34e4e4790f76b6042c84e955ab3fe4b2d7507d4e"
+  },
+  "bash/16-challenge-6.md": {
+    "updated": "2026-11-06T06:43:31.799Z",
+    "sha256": "2e23ce08490e90e9ffc08120a3749100fa69648af28089cf1d9d50a7fab9a8ec"
+  },
+  "bash/17-challenge-7.md": {
+    "updated": "2026-11-06T06:43:31.799Z",
+    "sha256": "3703fe7f6130692f95fd1a6318df67bc5dd5b109de0777e3395f55ddbd7f502c"
+  },
+  "bash/18-challenge-8.md": {
+    "updated": "2026-11-06T13:34:16.355Z",
+    "sha256": "8fa1f3ee9cfe1b7a8e8f3748416ffa3db5d90c83e6cb7f146c09d0f3bccbb8a6"
+  },
+  "bash/19-challenge-9.md": {
+    "updated": "2026-11-06T07:52:22.413Z",
+    "sha256": "10eba894cb76a3bded7423f5cbac62a91067ded8fb5f00fa20ba6af8182587f7"
+  },
+  "javascript/00-history.md": {
+    "updated": "2026-12-06T16:50:59.906Z",
+    "sha256": "d95af266cdd1eb103af6442785fdac27fb7ac869afcf82dbd66cbfe69d51cd9b"
+  },
+  "javascript/01-variables-declarations.md": {
+    "updated": "2026-12-12T12:30:05.733Z",
+    "sha256": "f0bbf6159594089233ae1e4ebd3825d1ab4fbdf1ce8e5382d80e9fce0ff0cdd1"
+  },
+  "javascript/02-data-types-type-system.md": {
+    "updated": "2026-12-12T12:53:54.786Z",
+    "sha256": "d9092f3fe5cbb6f8d414ffc7361d4bd9f6700be5b00d79e64d72b99d0ad7371a"
+  },
+  "javascript/03-operators.md": {
+    "updated": "2026-12-13T14:29:49.846Z",
+    "sha256": "e9d2338782099bf13aff41d5955967df2cbbe892ed4450425034e81041f435bd"
+  },
+  "javascript/04-control-flow.md": {
+    "updated": "2026-12-12T14:20:23.743Z",
+    "sha256": "6df3c5ae271ecf4bb990d2ec40fa7852626fef6745bd690a8697af13487ad614"
+  },
+  "javascript/05-loops.md": {
+    "updated": "2026-12-12T14:42:48.182Z",
+    "sha256": "0dcb1e6f8d7b44b646e8720d134b9ef6a17ee67045d1a9da75ded18accae069e"
+  },
+  "javascript/06-functions.md": {
+    "updated": "2026-12-12T15:24:00.963Z",
+    "sha256": "8c093bf88cf7b3cdc68f3f78f35d052fb7c71713be79dbc0f225b300b982cb2b"
+  },
+  "javascript/07-arrays.md": {
+    "updated": "2026-12-12T15:36:55.213Z",
+    "sha256": "fffeaf9749147569345b4b61c006bdc080a5c12ac589eb6a2189731d8761f40f"
+  },
+  "javascript/08-objects.md": {
+    "updated": "2026-12-12T16:02:34.618Z",
+    "sha256": "9968c9d0fa1d1d917791ead2c033d9264b50c82ca78345d66edf3c8d6e715750"
+  },
+  "javascript/10-practical-questions.md": {
+    "updated": "2026-12-13T17:22:06.367Z",
+    "sha256": "0254d685caaa264ce0fae40ce563ed8daa713c89d7cd94c539ba231b45ea90b5"
+  },
+  "javascript/11-challenge-1.md": {
+    "updated": "2026-12-16T04:22:54.908Z",
+    "sha256": "1a9f39c32ccb06f9bb16b4420ee7dcd77c47eee04862a8dae8e932912b3b4596"
+  },
+  "javascript/12-challenge-2.md": {
+    "updated": "2026-12-16T04:22:42.472Z",
+    "sha256": "56e7a5b19f66df16f0f854d33f38d58dd7de1bdbc5ecdc84c584e209ec8fd8e5"
+  },
+  "javascript/13-challenge-3.md": {
+    "updated": "2026-12-16T04:16:28.055Z",
+    "sha256": "8689f981c99009f1bafffbe591d8ff655ac64ad702a8df118244578951b0da0a"
+  },
+  "javascript/14-challenge-4.md": {
+    "updated": "2026-12-16T04:22:35.906Z",
+    "sha256": "8d93630e16b1ee2d959516dab5f2f11efc10d782a82bcc1700e62c8c7515954d"
+  },
+  "javascript/15-challenge-5.md": {
+    "updated": "2026-12-16T05:50:12.165Z",
+    "sha256": "817245ec1e2ea51e61be2b61932aa04973c9228e00004b52e2ed1df67ab1112f"
+  },
+  "javascript/16-challenge-6.md": {
+    "updated": "2026-12-16T12:01:05.574Z",
+    "sha256": "4e3e3b2ddc8574c40106611158e913921d22cbdbe689a29d9c0c0784c5a0d744"
+  },
+  "javascript/17-challenge-7.md": {
+    "updated": "2026-12-16T13:31:21.077Z",
+    "sha256": "dda143738c8d7d0b9a129a95ce5796341ba150a6f73e0d7aead0b39930904fd6"
+  },
+  "javascript/18-challenge-8.md": {
+    "updated": "2026-12-19T11:40:32.629Z",
+    "sha256": "57fdaf5f5f79c9de6c051c4116c3be2897a18bd99f8180597936004bb9420ba0"
+  },
+  "javascript/90-handwritten-notes.md": {
+    "updated": "2026-12-21T14:38:21.686Z",
+    "sha256": "1181cea455d8e63b1e81a9e9b5ab879385f4b33347f66705bf125d37b02ae434"
+  },
+  "javascript/91-book-index.md": {
+    "updated": "2026-12-06T06:01:56.451Z",
+    "sha256": "ddae72a28a5443ed9e6a78c117d995faf335ec35cfd0c9feeed08cb8af1af8be"
+  }
+}
