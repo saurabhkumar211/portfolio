@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Practice
+Description: "Short exercises in formatting profile data, calculating shopping totals and checking JavaScript values."
+Time: 2026-12-13
+---
+
 # Practical coding questions
 
 ### Q01. Personal profile generator

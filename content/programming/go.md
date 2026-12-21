@@ -1,3 +1,10 @@
+---
+tags:
+  - Go
+Description: "Practice Go with slices, interfaces, error handling and goroutines, then build an HTTP reporting service."
+Time: 2026-12-21
+---
+
 # Go
 
 ## Packages, variables, and types

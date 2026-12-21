@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-4
+Description: "Check whether a file exists before creating a backup with a .bak extension."
+Time: 2026-11-06
+---
+
 # Challenge 4 · File checks and backups
 
 - Concepts tested: Conditionals (if [ -f ... ]), operators.

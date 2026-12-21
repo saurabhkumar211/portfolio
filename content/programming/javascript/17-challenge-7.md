@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-7
+Description: "Extract digits from a positive integer to calculate their sum, range and even or odd counts."
+Time: 2026-12-16
+---
+
 # Challenge 7 · Number digit analyzer
 
 `#JavaScript` `#WhileLoop` `#ArithmeticOperators` `#LogicBuilding`

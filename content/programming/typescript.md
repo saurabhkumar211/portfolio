@@ -1,3 +1,10 @@
+---
+tags:
+  - TypeScript
+Description: "Use type inference, unions, generics and validation to build a typed task board."
+Time: 2026-12-21
+---
+
 # TypeScript
 
 ## Type annotations and inference

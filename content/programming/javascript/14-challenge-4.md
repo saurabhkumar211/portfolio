@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-4
+Description: "Calculate an electricity bill using progressive rates and report the cost for each usage tier."
+Time: 2026-12-16
+---
+
 # Challenge 4 · Electricity bill calculator
 
 Calculate an electricity bill using progressive slab rates.

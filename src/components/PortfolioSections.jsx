@@ -1,4 +1,7 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { notesForSkill } from '../skillNotes';
+import SkillNoteDialog from './SkillNoteDialog';
 import {
   achievements, certifications, education, experience, profile, projects, securityWork, skills,
 } from '../profile';
@@ -30,11 +33,36 @@ function Entry({ title, organization, date, children }) {
   );
 }
 
-function Tags({ items }) {
+function Tags({ items, group, preview = false }) {
+  const [selected, setSelected] = useState(null);
+
   return (
-    <ul className="tags" aria-label="Tools and skills">
-      {items.map((item) => <li key={item}>{item}</li>)}
-    </ul>
+    <>
+      <ul className="tags skill-items" aria-label={group ?? 'Tools and skills'}>
+        {items.map((skill, index) => {
+          const notes = notesForSkill(skill);
+          if (preview && index >= 4 && !notes.length) return null;
+          if (!group && !notes.length) return <li key={skill}>{skill}</li>;
+          return (
+            <li key={skill}>
+              <button
+                type="button"
+                aria-haspopup="dialog"
+                onClick={() => setSelected({ skill, notes })}
+              >
+                {skill}
+                {notes.length > 0 && (
+                  <span className="skill-count">
+                    {notes.length} {notes.length === 1 ? 'note' : 'notes'}
+                  </span>
+                )}
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+      {selected && <SkillNoteDialog {...selected} onClose={() => setSelected(null)} />}
+    </>
   );
 }
 
@@ -58,8 +86,7 @@ export function ExperienceList() {
       {experience.map((item) => (
         <Entry key={item.title} title={item.title} organization={item.organization} date={item.date}>
           <p className="entry-location">{item.location}</p>
-          <p>{item.summary}</p>
-          <ul className="detail-list">{item.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+          <EntryDetails item={item} />
         </Entry>
       ))}
     </div>
@@ -107,7 +134,7 @@ export function SkillsList({ preview = false }) {
     <div className="entries">
       {skills.map((group) => (
         <Entry key={group.title} title={group.title}>
-          <Tags items={preview ? group.items.slice(0, 4) : group.items} />
+          <Tags items={group.items} group={group.title} preview={preview} />
         </Entry>
       ))}
     </div>

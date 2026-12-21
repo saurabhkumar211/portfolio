@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Chapter-1
+Description: "Navigate directories, search files with grep and combine shell commands using pipes and redirection."
+Time: 2026-10-31
+---
+
 # Chapter 1 · The shell, commands, and pipelines
 
 ### 1.1 Basic

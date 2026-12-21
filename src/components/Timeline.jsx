@@ -35,7 +35,7 @@ function Milestone({ item }) {
   }
 
   function handleEscape(event) {
-    if (event.key !== 'Escape') return;
+    if (event.key !== 'Escape' || event.target.closest('dialog')) return;
     event.currentTarget.querySelector('button').focus();
     endPreview();
     setPinned(false);

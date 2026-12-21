@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { BrowserRouter, Link, Route, Routes } from 'react-router-dom';
 import Hero from './components/Hero';
 import Programming from './components/Programming';
+import Pentesting from './components/Pentesting';
 import Writeups from './components/Writeups';
 import Timeline from './components/Timeline';
 import {
@@ -16,6 +17,7 @@ function HomePage() {
     <>
       <Hero />
       <Programming />
+      <Pentesting />
       <Writeups />
       <Timeline />
       <Section id="about" title="Education" link={{ path: '/about', label: 'About me' }}>

@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Loops
+Description: "Compare JavaScript loops and see how break and continue affect each iteration."
+Time: 2026-12-12
+---
+
 # Chapter 5 · Loops
 
 ### Why Loops?

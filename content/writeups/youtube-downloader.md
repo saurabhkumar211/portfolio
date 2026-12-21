@@ -1,3 +1,10 @@
+---
+tags:
+  - Writeups/yt-dlp
+Description: "How to use yt-dlp and FFmpeg to download playlists, convert audio and organize files on Windows, macOS and Linux."
+Time: 2026-12-21
+---
+
 # How to Download YouTube Videos, Playlists and Audio in Bulk
 
 this guide shows you how to:

@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-2
+Description: "Read a filename from a command-line argument or prompt for it when the argument is missing."
+Time: 2026-11-06
+---
+
 # Challenge 2 · File argument or prompt
 
 - Concepts tested: Command-line arguments ($1), Conditionals (if/else), and fallback user input (read). (This matches the exact pattern in your notebook notes!)

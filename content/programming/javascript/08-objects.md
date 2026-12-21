@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Objects
+Description: "Read nested object properties, destructure values and loop through keys in JavaScript."
+Time: 2026-12-12
+---
+
 # Chapter 8 · Objects
 
 ### What is an Object?

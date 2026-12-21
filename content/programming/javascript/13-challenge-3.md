@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-3
+Description: "Diagnose and correct errors involving block scope, hoisting and variable declarations."
+Time: 2026-12-16
+---
+
 # Challenge 3 · Scope and hoisting errors
 
 The following program contains multiple errors. Identify each error, explain why it occurs and rewrite the program so that it produces the expected output.

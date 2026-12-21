@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-1
+Description: "Calculate monthly and annual take-home pay from a base salary, allowances and a provident fund deduction."
+Time: 2026-12-16
+---
+
 # Challenge 1 · Employee salary calculator
 
 | Chapter | Topics                                              |

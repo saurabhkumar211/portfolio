@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-5
+Description: "Loop from 1 to 20 and use the remainder operator to label each number as even or odd."
+Time: 2026-11-06
+---
+
 # Challenge 5 · Even and odd numbers
 
 - Concepts tested: Numerical C-style for loops (for ((...))), if statements inside loops.

@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-6
+Description: "Validate two players’ choices and decide who wins a round of rock, paper, scissors."
+Time: 2026-12-16
+---
+
 # Challenge 6 · Rock, paper, scissors
 
 `#JavaScript` `#ControlFlow` `#LogicalOperators` `#CodingChallenge`

@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Chapter-2
+Description: "Choose a script interpreter, read user input, loop over values and check exit codes in Bash."
+Time: 2026-10-31
+---
+
 # Chapter 2 · Scripts, loops, and user input
 
 ### 2.1 Script Fundamentals    

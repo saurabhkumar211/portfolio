@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Functions
+Description: "Define functions, pass arguments, return values and work with default and rest parameters."
+Time: 2026-12-12
+---
+
 # Chapter 6 · Functions
 
 ### What are Functions?

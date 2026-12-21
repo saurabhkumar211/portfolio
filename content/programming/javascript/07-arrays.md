@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Arrays
+Description: "Create and update arrays, iterate over elements and unpack values with destructuring."
+Time: 2026-12-12
+---
+
 # Chapter 7 · Arrays
 
 ### What is an Array?

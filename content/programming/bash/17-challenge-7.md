@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-7
+Description: "Use command -v and an exit status to report whether a shell command is available."
+Time: 2026-11-06
+---
+
 # Challenge 7 · Check command availability
 
 - Concepts tested: Command availability checks, conditional branching, and special parameters ($?).

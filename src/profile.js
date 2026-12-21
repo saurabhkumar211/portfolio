@@ -162,7 +162,7 @@ export const skills = [
     title: 'Application Security and Penetration Testing',
     items: [
       'Secure Code Review', 'Manual Penetration Testing', 'OWASP Top 10', 'API Security',
-      'Burp Suite', 'OWASP ZAP', 'SQLMap', 'FFUF', 'Gobuster', 'Authentication and Access Control',
+      'Burp Suite', 'OWASP ZAP', 'SQLMap', 'FFUF', 'Gobuster', 'Authentication', 'Access Control',
       'Session Management', 'JWT', 'OAuth 2.0', 'CORS', 'SAST', 'DAST',
     ],
   },
@@ -189,8 +189,12 @@ export const skills = [
     ],
   },
   {
-    title: 'Programming and Automation',
-    items: ['Python', 'Bash', 'Automation Scripting', 'OSINT Scripting'],
+    title: 'Programming Languages',
+    items: ['Bash', 'Python', 'JavaScript', 'TypeScript', 'Go', 'Rust'],
+  },
+  {
+    title: 'Automation',
+    items: ['Automation Scripting', 'OSINT Scripting'],
   },
   {
     title: 'Digital Forensics',

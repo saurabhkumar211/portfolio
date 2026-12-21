@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Variables Declarations
+Description: "Compare var, let and const through examples of scope, hoisting, reassignment and redeclaration."
+Time: 2026-12-12
+---
+
 # Chapter 1 · Variables & Declarations
 
 ### What is JavaScript?

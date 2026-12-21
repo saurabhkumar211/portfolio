@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-8
+Description: "Validate an inclusive range of integers and calculate separate counts and sums for even and odd numbers."
+Time: 2026-12-19
+---
+
 # Challenge 8 · Number range analyzer
 
 Write a program that analyzes all integers between a starting and ending number, inclusive.

@@ -14,6 +14,8 @@ const noteFiles = import.meta.glob('../../content/programming/*/*.[mM][dD]', {
   eager: true,
 });
 
+const languageOrder = ['bash.md', 'python.md', 'javascript.md', 'typescript.md', 'go.md', 'rust.md'];
+
 const languages = Object.entries(syllabi).map(([file, syllabus]) => {
   const folder = file.replace(/\.md$/i, '/');
   const notes = Object.entries(noteFiles)
@@ -22,7 +24,7 @@ const languages = Object.entries(syllabi).map(([file, syllabus]) => {
     .map(([path, note]) => ({ ...note, path }));
   const updatedAt = Math.max(0, ...notes.map(note => note.updatedAt));
   return { ...syllabus, file, notes, updatedAt };
-});
+}).sort((a, b) => languageOrder.indexOf(a.file.split('/').pop()) - languageOrder.indexOf(b.file.split('/').pop()));
 
 const week = 7 * 24 * 60 * 60 * 1000;
 const dateFormat = new Intl.DateTimeFormat('en-GB', {

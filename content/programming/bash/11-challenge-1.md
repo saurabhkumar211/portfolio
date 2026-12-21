@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-1
+Description: "Prompt for a name and birth year, then print a greeting with an estimated age."
+Time: 2026-11-06
+---
+
 # Challenge 1 · Greeting and age calculator
 
 - Concepts tested: Variables, User Input (read), and basic echo.

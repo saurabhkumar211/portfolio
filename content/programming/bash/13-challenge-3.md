@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-3
+Description: "Use a Bash loop to create five numbered text files and write a line to each one."
+Time: 2026-11-06
+---
+
 # Challenge 3 · Batch file creator
 
 - Concepts tested: for loops, variables, and file creation (touch).

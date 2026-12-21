@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-8
+Description: "Build a repeating menu that displays the time or working directory until the user chooses to exit."
+Time: 2026-11-06
+---
+
 # Challenge 8 · Interactive menu
 
 Concepts tested: while loops, case statements, and user input prompts.

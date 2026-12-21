@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-5
+Description: "Validate HTTP status codes, count responses by category and calculate the success rate."
+Time: 2026-12-16
+---
+
 # Challenge 5 · HTTP status code classifier
 
 Build a console-based program that classifies HTTP status codes from a predefined array.

@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Challenge-2
+Description: "Distinguish finite numbers and numeric strings from invalid inputs in an array."
+Time: 2026-12-16
+---
+
 # Challenge 2 · Numeric input validator
 
 Create a program that checks whether each value in an array is a valid finite number, a numeric string, or an invalid numeric input.

@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Operators
+Description: "Examples of arithmetic, assignment, comparison, logical, unary and conditional operators."
+Time: 2026-12-13
+---
+
 # Chapter 3 · Operators
 
 - Operators are special symbols or keywords in JavaScript used to perform operations on values(operands).

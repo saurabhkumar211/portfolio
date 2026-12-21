@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash
+Description: "Practice Bash commands, variables, pipelines and file permissions, then build a directory report."
+Time: 2026-12-21
+---
+
 # Bash
 
 ## Shell basics and navigation

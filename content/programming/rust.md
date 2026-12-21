@@ -1,3 +1,10 @@
+---
+tags:
+  - Rust
+Description: "Explore ownership, borrowing, error handling and concurrency in Rust, then build a text analysis tool."
+Time: 2026-12-21
+---
+
 # Rust
 
 ## Cargo, variables, and types

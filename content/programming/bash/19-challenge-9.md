@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-9
+Description: "A Bash menu that groups system utilities, file checksums and user information in a case statement."
+Time: 2026-11-06
+---
+
 # Challenge 9 · Command-line utility menu
 
 ```bash

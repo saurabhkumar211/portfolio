@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Study Guide
+Description: "A study guide to JavaScript fundamentals, branching, loops, collections, functions and scope."
+Time: 2026-12-21
+---
+
 # JavaScript Notes · Handwritten study guide
 
 A reading guide to the 49-page handwritten JavaScript notebook. Page numbers follow the original PDF.

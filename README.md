@@ -1,3 +1,10 @@
+---
+tags:
+  - Portfolio/Documentation
+Description: "How to run Saurabh Kumar’s portfolio locally, edit its content and publish it with GitHub Pages."
+Time: 2026-12-21
+---
+
 # Saurabh Kumar · Portfolio
 
 A React and Vite portfolio with a Three.js background, a work and education timeline, programming notes, and Markdown write-ups.

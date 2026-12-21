@@ -247,12 +247,32 @@ a, button { transition: color 140ms, border-color 140ms, background-color 140ms;
   min-width: 0;
 }
 
-#programming, #writeups { margin-bottom: var(--gap); }
+#programming, #pentesting, #writeups { margin-bottom: var(--gap); }
+.pentesting-disclosure > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 3.25rem;
+  cursor: pointer;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+.pentesting-disclosure > summary::-webkit-details-marker { display: none; }
+.pentesting-disclosure > summary::after { content: '+'; color: var(--accent); font-size: 1.35rem; }
+.pentesting-disclosure[open] > summary::after { content: '−'; }
+.pentesting-disclosure > summary:hover { color: var(--accent); }
+.pentesting-disclosure > summary :is(h4, h5) { margin: 0; font: 700 1.05rem/1.4 var(--heading); }
+.pentesting-disclosure { border-top: 1px solid var(--border); }
+.pentesting-folder { margin-left: clamp(0.5rem, 2vw, 1.25rem); }
+.pentesting-disclosure > summary { padding-block: 0.5rem; }
+.pentesting-folder > .writeup { margin-left: clamp(0.5rem, 2vw, 1.25rem); }
 .language-options {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--card-columns, 6), minmax(0, 1fr));
   gap: 0.75rem;
 }
+#pentesting { --card-columns: 4; }
 
 .language-options button {
   display: flex;
@@ -300,11 +320,11 @@ a, button { transition: color 140ms, border-color 140ms, background-color 140ms;
 .study-options button:hover { color: var(--text); }
 .language-options button:hover { border-color: var(--accent); }
 .language-options button[aria-expanded="true"] { background: #30271e; border-color: var(--accent); color: var(--accent); }
-#syllabus > h3 { margin: 1.6rem 0 0.5rem; font-size: 1.25rem; }
-#syllabus .writeup summary { font: 600 1.08rem/1.4 'Source Sans 3', sans-serif; }
+:is(#syllabus, #pentesting-content) > h3 { margin: 1.6rem 0 0.5rem; font-size: 1.25rem; }
+:is(#syllabus, #pentesting-content) .writeup summary { font: 600 1.08rem/1.4 'Source Sans 3', sans-serif; }
 #syllabus .writeup summary:has(.note-date) { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; }
-#syllabus .markdown h3 { font-size: 1rem; }
-#syllabus .markdown h3:not(:first-child) { margin-top: 1.75rem; }
+:is(#syllabus, #pentesting-content) .markdown h3 { font-size: 1rem; }
+:is(#syllabus, #pentesting-content) .markdown h3:not(:first-child) { margin-top: 1.75rem; }
 #writeups .section-heading { margin-bottom: 0; }
 .writeup-empty { margin-top: 1rem; color: var(--muted); }
 .writeup + .writeup { border-top: 1px solid var(--border); }
@@ -505,6 +525,68 @@ a, button { transition: color 140ms, border-color 140ms, background-color 140ms;
   font-size: 0.87rem;
 }
 
+.skill-items { align-items: center; }
+.skill-items li:has(button) { padding: 0; max-width: 100%; }
+.skill-items button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid transparent;
+  border-radius: inherit;
+  background: transparent;
+  text-align: left;
+}
+.skill-count { color: var(--accent); font-size: 0.8rem; white-space: nowrap; }
+.skill-items button:has(.skill-count) { border-color: #69563e; }
+.skill-items button:is(:hover, :focus-visible), .skill-results button:is(:hover, :focus-visible) {
+  color: var(--accent-hover);
+  border-color: var(--accent);
+  background: #30271e;
+}
+
+body:has(.skill-dialog[open]) { overflow: hidden; }
+.skill-dialog {
+  width: min(50rem, 92vw);
+  max-height: 85dvh;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #101216;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.skill-dialog[open] { display: flex; flex-direction: column; }
+.skill-dialog::backdrop { background: rgb(0 0 0 / 72%); }
+.skill-dialog header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem var(--gutter);
+  border-bottom: 1px solid var(--border);
+}
+.skill-dialog h2 { outline: none; }
+.skill-close, .skill-back { border: 0; color: var(--accent); background: transparent; }
+.skill-back { padding: 0 0 0.5rem; }
+.skill-close { padding: 0.3rem 0.7rem; border-radius: 6px; background: #21252b; }
+.skill-close:hover, .skill-back:hover { color: var(--accent-hover); text-decoration: underline; }
+.skill-body { overflow-y: auto; overscroll-behavior: contain; padding: 1.25rem var(--gutter); }
+.skill-body .markdown { padding-bottom: 0; }
+.skill-results { list-style: none; margin: 0; padding: 0; }
+.skill-results li + li { margin-top: 0.75rem; }
+.skill-results button {
+  width: 100%;
+  padding: 1rem;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: #17191e;
+}
+.skill-description, .skill-time { display: block; color: var(--muted); }
+.skill-time { color: var(--subtle); font-size: 0.9rem; margin-top: 0.25rem; }
+.skill-time + .markdown { margin-top: 1rem; }
+
 .contact-list > div, .contact-list dd { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
 .contact-list > div { padding-block: 0.4rem; }
 .contact-list dt { flex-basis: 3.4rem; font-size: 1rem; color: var(--muted); }
@@ -550,7 +632,7 @@ a, button { transition: color 140ms, border-color 140ms, background-color 140ms;
 }
 
 @media (max-width: 1040px) {
-  .language-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #programming { --card-columns: 3; }
   html { scroll-padding-top: 8rem; }
   .header-inner { padding-top: 0.75rem; gap: 0.25rem 0.8rem; }
   .primary-nav { flex-basis: 100%; order: 1; justify-content: space-between; gap: 0.25rem 0.6rem; }

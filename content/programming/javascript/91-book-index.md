@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Book Index
+Description: "A chapter and page index for GoalKicker’s JavaScript Notes for Professionals."
+Time: 2026-12-06
+---
+
 # Reference · JavaScript Notes for Professionals
 
 Chapter guide to [JavaScript Notes for Professionals](https://goalkicker.com/JavaScriptBook/), compiled by GoalKicker from Stack Overflow Documentation. Page numbers refer to the PDF file.

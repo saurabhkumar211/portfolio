@@ -1,3 +1,10 @@
+---
+tags:
+  - Bash/Challenge-6
+Description: "Validate two extension arguments and rename matching files in the current directory."
+Time: 2026-11-06
+---
+
 # Challenge 6 · Rename files by extension
 
 - Concepts tested: Positional arguments ($1, $2), for loops, and string manipulation/file renaming (mv).

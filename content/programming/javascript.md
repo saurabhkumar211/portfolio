@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript
+Description: "Explore JavaScript values, functions, DOM events and asynchronous requests, then build a reading list."
+Time: 2026-12-21
+---
+
 # JavaScript
 
 ## Values, variables, and operators

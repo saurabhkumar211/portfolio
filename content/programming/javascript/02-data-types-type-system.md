@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Data Types Type System
+Description: "Explore JavaScript’s primitive and reference values, type checks and conversions."
+Time: 2026-12-12
+---
+
 # Chapter 2 · Data Types + Type System
 
 ### 📦 What Are Data Types?

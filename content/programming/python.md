@@ -1,3 +1,10 @@
+---
+tags:
+  - Python
+Description: "Practice Python data structures, functions, file handling and tests while building a command-line expense tracker."
+Time: 2026-12-21
+---
+
 # Python
 
 ## Variables, types, and input

@@ -1,3 +1,10 @@
+---
+tags:
+  - JavaScript/Control Flow
+Description: "Choose between if statements, switch cases and early returns to control which code runs."
+Time: 2026-12-12
+---
+
 # Chapter 4 · Control Flow
 
 ### What is Control Flow?
